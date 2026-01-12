@@ -1,3 +1,6 @@
+# _config.yml - Customized for Zichen Liu (Academic Pages)
+# Repo renamed to Chi-chan-Lau.github.io — settings below match a User site deployment.
+
 # Basic Site Settings
 locale: "en-US"
 site_theme: "default"
@@ -5,13 +8,13 @@ title: "Zichen Liu — PhD Student, Computer Science"
 title_separator: "-"
 name: &name "Zichen Liu"
 description: &description "PhD Student in Computer Science at Arizona State University — Research: Software Engineering, Program Analysis, and ML for mobile/privacy."
-url: "https://chi-chan-lau.github.io"  
-baseurl: ""
-repository: "Chi-chan-Lau/Chi-chan-Lau.github.io" 
+url: "https://chi-chan-lau.github.io"
+baseurl: "" 
+repository: "Chi-chan-Lau/Chi-chan-Lau.github.io"
 
 # Site Author - sidebar profile
 author:
-  avatar: "profile.png"           
+  avatar: "profile.png"
   name: "Zichen Liu"
   pronouns:
   bio: "PhD Student, Arizona State University. Research: Software engineering, program analysis, and ML for mobile app privacy & security."
@@ -23,7 +26,7 @@ author:
   # Academic websites / identifiers
   academia:
   arxiv:
-  googlescholar: "https://scholar.google.com/citations?user=DDqnbpkAAAAJ&hl=en" 
+  googlescholar: "https://scholar.google.com/citations?user=DDqnbpkAAAAJ&hl=en"
   inspire-hep:
   impactstory:
   orcid: "https://orcid.org/0009-0000-6868-4451"
@@ -38,7 +41,7 @@ author:
   bitbucket:
   codepen:
   dribbble:
-  github: "Chi-chan-Lau"  
+  github: "Chi-chan-Lau"
   kaggle:
   stackoverflow:
 
